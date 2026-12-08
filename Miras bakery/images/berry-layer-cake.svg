@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#eee6dc"/>
+  <ellipse cx="400" cy="470" rx="260" ry="50" fill="#cfc3b3"/>
+  <!-- stand -->
+  <rect x="330" y="420" width="140" height="50" fill="#e9e3d9"/>
+  <!-- cake layers -->
+  <rect x="240" y="290" width="320" height="130" fill="#f8efe2"/>
+  <rect x="240" y="290" width="320" height="28" fill="#fdfaf4"/>
+  <rect x="240" y="350" width="320" height="10" fill="#f3d7d9"/>
+  <rect x="260" y="200" width="280" height="90" fill="#fff8ef"/>
+  <rect x="260" y="200" width="280" height="22" fill="#fffdf9"/>
+  <rect x="260" y="250" width="280" height="8" fill="#f3d7d9"/>
+  <!-- frosting swirls -->
+  <g fill="#fff" stroke="#e8d9c8" stroke-width="2">
+    <circle cx="300" cy="200" r="16"/><circle cx="350" cy="196" r="16"/><circle cx="400" cy="196" r="16"/><circle cx="450" cy="198" r="16"/><circle cx="500" cy="200" r="16"/>
+  </g>
+  <!-- berries -->
+  <g>
+    <circle cx="290" cy="170" r="14" fill="#8a1d3a"/><circle cx="330" cy="160" r="14" fill="#b3264a"/>
+    <circle cx="380" cy="168" r="14" fill="#8a1d3a"/><circle cx="430" cy="158" r="14" fill="#c2374f"/>
+    <circle cx="480" cy="170" r="14" fill="#8a1d3a"/><circle cx="520" cy="160" r="12" fill="#b3264a"/>
+    <circle cx="355" cy="232" r="10" fill="#4a2a6b"/><circle cx="420" cy="236" r="10" fill="#4a2a6b"/>
+  </g>
+  <g fill="#7fb06a"><ellipse cx="310" cy="150" rx="8" ry="4"/><ellipse cx="400" cy="150" rx="8" ry="4"/><ellipse cx="500" cy="152" rx="8" ry="4"/></g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#f2efe8"/>
+  <rect x="0" y="440" width="800" height="160" fill="#d8cdbb"/>
+  <ellipse cx="400" cy="440" rx="240" ry="36" fill="#c4b6a0"/>
+  <!-- cake body -->
+  <rect x="220" y="280" width="360" height="160" fill="#fff6d6"/>
+  <ellipse cx="400" cy="280" rx="180" ry="30" fill="#fffbe9"/>
+  <rect x="220" y="330" width="360" height="12" fill="#f5d94a"/>
+  <!-- buttercream swirls -->
+  <g fill="none" stroke="#fffdf4" stroke-width="22" stroke-linecap="round">
+    <path d="M250 300 Q300 250 350 300 T450 300 T550 300"/>
+    <path d="M280 260 Q330 215 380 260 T480 260"/>
+  </g>
+  <g fill="#fff" stroke="#efe2b8" stroke-width="2">
+    <circle cx="400" cy="232" r="14"/><circle cx="350" cy="250" r="12"/><circle cx="450" cy="250" r="12"/>
+  </g>
+  <!-- lemon slice -->
+  <circle cx="600" cy="400" r="34" fill="#f7e14c" stroke="#e0b92a" stroke-width="5"/>
+  <circle cx="600" cy="400" r="26" fill="#fbf0a6"/>
+  <g stroke="#f7e14c" stroke-width="3"><line x1="600" y1="378" x2="600" y2="422"/><line x1="578" y1="400" x2="622" y2="400"/><line x1="585" y1="385" x2="615" y2="415"/><line x1="615" y1="385" x2="585" y2="415"/></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#f4f3f1"/>
+  <rect x="0" y="420" width="800" height="180" fill="#b5835a"/>
+  <g stroke="#9a6c46" stroke-width="3" opacity="0.5">
+    <line x1="0" y1="460" x2="800" y2="460"/><line x1="0" y1="500" x2="800" y2="500"/><line x1="0" y1="540" x2="800" y2="540"/>
+  </g>
+  <!-- sourdough loaf -->
+  <ellipse cx="230" cy="350" rx="150" ry="95" fill="#c98a4b"/>
+  <ellipse cx="230" cy="335" rx="130" ry="75" fill="#d9a064"/>
+  <path d="M150 320 Q190 290 230 310 Q270 290 310 320" stroke="#8a5428" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M170 350 Q210 325 240 345" stroke="#8a5428" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- croissants -->
+  <g fill="#e0a85a" stroke="#b97a33" stroke-width="3">
+    <path d="M420 440 Q440 360 490 400 Q520 350 550 410 Q580 380 600 440 Q520 470 420 440Z"/>
+    <path d="M480 450 Q500 380 540 420 Q560 390 575 445 Q525 470 480 450Z" fill="#eab76a"/>
+  </g>
+  <!-- berry cake -->
+  <rect x="600" y="300" width="150" height="110" rx="6" fill="#fff4ec"/>
+  <rect x="600" y="300" width="150" height="30" fill="#f7d9d6"/>
+  <g fill="#b3264a"><circle cx="630" cy="350" r="9"/><circle cx="665" cy="360" r="9"/><circle cx="700" cy="348" r="9"/><circle cx="725" cy="372" r="9"/></g>
+  <!-- counter light -->
+  <circle cx="120" cy="120" r="180" fill="#fff" opacity="0.25"/>
+</svg>
